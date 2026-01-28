@@ -9,8 +9,8 @@ import { Footer } from "@/components/layout/footer";
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
 export const metadata: Metadata = {
-  title: "Altitude Cloud - Enterprise Cloud Solutions",
-  description: "Scalable, secure, and innovative cloud services for enterprise businesses.",
+  title: "My E-Commerce",
+  description: "Your one-stop shop for everything you need.",
 };
 
 export default function RootLayout({

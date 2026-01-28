@@ -3,13 +3,25 @@
     {
       "id": "hero-image",
       "description": "A modern data center with glowing servers, representing the cloud infrastructure.",
-      "imageUrl": "https://images.unsplash.com/photo-1682559736721-c2e77ff4c650?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkYXRhJTIwY2VudGVyfGVufDB8fHx8MTc2OTQ4OTgwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1561233835-f937539b95b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkYXRhJTIwY2VudGVyfGVufDB8fHx8MTc2OTQ4OTgwMHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "data center"
+    },
+    {
+      "id": "hero-image-2",
+      "description": "Abstract technological background with connecting dots and lines.",
+      "imageUrl": "https://images.unsplash.com/photo-1604011237320-8e0506614fdf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhYnN0cmFjdCUyMHRlY2hub2xvZ3l8ZW58MHx8fHwxNzY5NjAxMjU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract technology"
+    },
+    {
+      "id": "hero-image-3",
+      "description": "A person interacting with a futuristic digital interface.",
+      "imageUrl": "https://images.unsplash.com/photo-1658953229625-aad99d7603b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmdXR1cmlzdGljJTIwaW50ZXJmYWNlfGVufDB8fHx8MTc2OTU4MDcxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic interface"
     },
     {
       "id": "avatar-1",
       "description": "Portrait of a smiling professional woman.",
-      "imageUrl": "https://images.unsplash.com/photo-1610655507808-a59293f4e332?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2OTUxMzQyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1614283233556-f35b0c801ef1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29tYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njk1MTM0MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "woman portrait"
     },
     {
@@ -21,26 +33,170 @@
     {
       "id": "avatar-3",
       "description": "Portrait of a smiling person.",
-      "imageUrl": "https://images.unsplash.com/flagged/photo-1595514191830-3e96a518989b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY5NTE4ODQwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njk1MTg4NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "person portrait"
     },
     {
       "id": "logo-1",
       "description": "Abstract geometric logo for a tech company.",
-      "imageUrl": "https://images.unsplash.com/photo-1619551734325-81aaf323686c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3Njk1MDM5NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1562705121-e624542c7b9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3Njk1MDM5NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "company logo"
     },
     {
       "id": "logo-2",
       "description": "Minimalist wordmark logo.",
-      "imageUrl": "https://images.unsplash.com/photo-1620288627223-53302f4e8c74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3Njk1MDM5NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1562705121-e624542c7b9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3Njk1MDM5NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "company logo"
     },
     {
       "id": "logo-3",
       "description": "Circular emblem logo.",
-      "imageUrl": "https://images.unsplash.com/photo-1562705121-e624542c7b9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3Njk1MDM5NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1622465911368-72162f8da3e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3Njk1MDM5NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "company logo"
+    },
+    {
+      "id": "product-1",
+      "description": "Classic Leather Watch",
+      "imageUrl": "https://images.unsplash.com/photo-1667854792753-26ec904c0295?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsZWF0aGVyJTIwd2F0Y2h8ZW58MHx8fHwxNzY5NTY4MTAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather watch"
+    },
+    {
+      "id": "product-2",
+      "description": "Wireless Bluetooth Headphones",
+      "imageUrl": "https://images.unsplash.com/photo-1491927570842-0261e477d937?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3aXJlbGVzcyUyMGhlYWRwaG9uZXN8ZW58MHx8fHwxNzY5NTM2MjI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wireless headphones"
+    },
+    {
+      "id": "product-3",
+      "description": "Stylish Sunglasses",
+      "imageUrl": "https://images.unsplash.com/photo-1610136649349-0f646f318053?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzdW5nbGFzc2VzfGVufDB8fHx8MTc2OTUxMDUyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sunglasses"
+    },
+    {
+      "id": "product-4",
+      "description": "Minimalist Backpack",
+      "imageUrl": "https://images.unsplash.com/photo-1577733975197-3b950ca5cabe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxiYWNrcGFja3xlbnwwfHx8fDE3Njk1NzQxMTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "backpack"
+    },
+    {
+      "id": "product-5",
+      "description": "Smart Fitness Tracker",
+      "imageUrl": "https://images.unsplash.com/photo-1480179087180-d9f0ec044897?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmaXRuZXNzJTIwdHJhY2tlcnxlbnwwfHx8fDE3Njk1NDcyMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fitness tracker"
+    },
+    {
+      "id": "product-6",
+      "description": "Modern Desk Lamp",
+      "imageUrl": "https://images.unsplash.com/photo-1601642964568-1917224f4e4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkZXNrJTIwbGFtcHxlbnwwfHx8fDE3Njk1MTg2MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desk lamp"
+    },
+    {
+      "id": "product-1-a",
+      "description": "Classic Leather Watch - side view",
+      "imageUrl": "https://images.unsplash.com/photo-1667854792753-26ec904c0295?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsZWF0aGVyJTIwd2F0Y2h8ZW58MHx8fHwxNzY5NTY4MTAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather watch"
+    },
+    {
+      "id": "product-1-b",
+      "description": "Classic Leather Watch - front view",
+      "imageUrl": "https://images.unsplash.com/photo-1651735060501-5c48b522b228?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsZWF0aGVyJTIwd2F0Y2h8ZW58MHx8fHwxNzY5NTY4MTAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather watch"
+    },
+    {
+      "id": "product-1-c",
+      "description": "Classic Leather Watch - on wrist",
+      "imageUrl": "https://images.unsplash.com/photo-1605930039769-1d626ba74eae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3YXRjaCUyMHdyaXN0fGVufDB8fHx8MTc2OTUwMzM3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "watch wrist"
+    },
+    {
+      "id": "product-2-a",
+      "description": "Wireless Bluetooth Headphones - angled view",
+      "imageUrl": "https://images.unsplash.com/photo-1637780852590-8ab27248ec41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3aXJlbGVzcyUyMGhlYWRwaG9uZXN8ZW58MHx8fHwxNzY5NTM2MjI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wireless headphones"
+    },
+    {
+      "id": "product-2-b",
+      "description": "Wireless Bluetooth Headphones - side view",
+      "imageUrl": "https://images.unsplash.com/photo-1609081219090-a6d81d3085bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3aXJlbGVzcyUyMGhlYWRwaG9uZXN8ZW58MHx8fHwxNzY5NTM2MjI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wireless headphones"
+    },
+    {
+      "id": "product-2-c",
+      "description": "Wireless Bluetooth Headphones - folded",
+      "imageUrl": "https://images.unsplash.com/photo-1689357642408-6ce34b5bd271?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoZWFkcGhvbmVzJTIwZm9sZGVkfGVufDB8fHx8MTc2OTYwMTIxNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headphones folded"
+    },
+    {
+      "id": "product-3-a",
+      "description": "Stylish Sunglasses - front view",
+      "imageUrl": "https://images.unsplash.com/photo-1610136649349-0f646f318053?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzdW5nbGFzc2VzfGVufDB8fHx8MTc2OTUxMDUyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sunglasses"
+    },
+    {
+      "id": "product-3-b",
+      "description": "Stylish Sunglasses - side view",
+      "imageUrl": "https://images.unsplash.com/photo-1763935866217-2010e7320abc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzdW5nbGFzc2VzJTIwc2lkZXxlbnwwfHx8fDE3Njk2MDIyMTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sunglasses side"
+    },
+    {
+      "id": "product-3-c",
+      "description": "Stylish Sunglasses - in case",
+      "imageUrl": "https://images.unsplash.com/photo-1630659115266-26d2ce96ed6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzdW5nbGFzc2VzJTIwY2FzZXxlbnwwfHx8fDE3Njk2MDIyMTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sunglasses case"
+    },
+    {
+      "id": "product-4-a",
+      "description": "Minimalist Backpack - front view",
+      "imageUrl": "https://images.unsplash.com/photo-1499803270242-467f7311582d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxiYWNrcGFja3xlbnwwfHx8fDE3Njk1NzQxMTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "backpack"
+    },
+    {
+      "id": "product-4-b",
+      "description": "Minimalist Backpack - open",
+      "imageUrl": "https://images.unsplash.com/photo-1472826084753-4f7e8df18800?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiYWNrcGFjayUyMG9wZW58ZW58MHx8fHwxNzY5NTYyMTU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "backpack open"
+    },
+    {
+      "id": "product-4-c",
+      "description": "Minimalist Backpack - on person",
+      "imageUrl": "https://images.unsplash.com/photo-1542014262092-0fe8c05d30f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiYWNrcGFjayUyMHBlcnNvbnxlbnwwfHx8fDE3Njk2MDIyMTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "backpack person"
+    },
+    {
+      "id": "product-5-a",
+      "description": "Smart Fitness Tracker - screen detail",
+      "imageUrl": "https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmaXRuZXNzJTIwdHJhY2tlcnxlbnwwfHx8fDE3Njk1NDcyMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fitness tracker"
+    },
+    {
+      "id": "product-5-b",
+      "description": "Smart Fitness Tracker - on wrist",
+      "imageUrl": "https://images.unsplash.com/photo-1554543101-f168670ee34b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0cmFja2VyJTIwd3Jpc3R8ZW58MHx8fHwxNzY5NjAyMjE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tracker wrist"
+    },
+    {
+      "id": "product-5-c",
+      "description": "Smart Fitness Tracker - with app",
+      "imageUrl": "https://images.unsplash.com/photo-1692681157014-2f7ee75c0ea0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0cmFja2VyJTIwYXBwfGVufDB8fHx8MTc2OTYwMjIxNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tracker app"
+    },
+    {
+      "id": "product-6-a",
+      "description": "Modern Desk Lamp - on desk",
+      "imageUrl": "https://images.unsplash.com/photo-1579326882518-21eaa7893b02?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkZXNrJTIwbGFtcHxlbnwwfHx8fDE3Njk1MTg2MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desk lamp"
+    },
+    {
+      "id": "product-6-b",
+      "description": "Modern Desk Lamp - angled view",
+      "imageUrl": "https://images.unsplash.com/photo-1523380262778-076eb862d38f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGVzayUyMGxhbXB8ZW58MHx8fHwxNzY5NTE4NjAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desk lamp"
+    },
+    {
+      "id": "product-6-c",
+      "description": "Modern Desk Lamp - close up",
+      "imageUrl": "https://images.unsplash.com/photo-1523380262778-076eb862d38f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGVzayUyMGxhbXB8ZW58MHx8fHwxNzY5NTE4NjAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desk lamp"
     }
   ]
 }

@@ -1,85 +1,99 @@
 import {
   Card,
   CardContent,
-  CardDescription,
   CardFooter,
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Check, Server, Database, Container, LineChart } from "lucide-react";
+import Link from "next/link";
+import Image from "next/image";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
-const products = [
+const allProducts = [
   {
-    icon: Server,
-    title: "Compute Engine",
-    description: "Scalable virtual machines to power your most demanding workloads, from development to enterprise-grade applications.",
-    features: ["Custom machine types", "Global network", "Per-second billing", "Live migration"],
-    price: "Starting at $24.50/mo",
+    id: "1",
+    name: "Classic Leather Watch",
+    price: 150,
+    image: PlaceHolderImages.find((img) => img.id === "product-1"),
+    category: 'best-sellers'
   },
   {
-    icon: Database,
-    title: "Cloud Storage",
-    description: "Infinitely scalable, durable, and highly available object storage for all your data needs, from archives to rich media.",
-    features: ["Global edge caching", "Object lifecycle management", "Versioning", "Multiple storage classes"],
-    price: "Pay-as-you-go",
+    id: "2",
+    name: "Wireless Bluetooth Headphones",
+    price: 100,
+    image: PlaceHolderImages.find((img) => img.id === "product-2"),
+    category: 'best-sellers'
   },
   {
-    icon: Container,
-    title: "Kubernetes Engine",
-    description: "Managed Kubernetes service for running containerized applications at scale, with auto-scaling and multi-cluster support.",
-    features: ["Autopilot mode", "GKE Sandbox", "Cloud Run integration", "Enterprise-ready"],
-    price: "Free control plane",
+    id: "3",
+    name: "Stylish Sunglasses",
+    price: 80,
+    image: PlaceHolderImages.find((img) => img.id === "product-3"),
+    category: 'best-sellers'
   },
   {
-    icon: LineChart,
-    title: "Big Data Analytics",
-    description: "A comprehensive suite of tools for data warehousing, real-time analytics, and machine learning at petabyte scale.",
-    features: ["Serverless data warehouse", "Streaming analytics", "AI Platform integration", "Business intelligence"],
-    price: "On-demand pricing",
+    id: "4",
+    name: "Minimalist Backpack",
+    price: 120,
+    image: PlaceHolderImages.find((img) => img.id === "product-4"),
+    category: 'new-products'
+  },
+  {
+    id: "5",
+    name: "Smart Fitness Tracker",
+    price: 200,
+    image: PlaceHolderImages.find((img) => img.id === "product-5"),
+    category: 'new-products'
+  },
+  {
+    id: "6",
+    name: "Modern Desk Lamp",
+    price: 60,
+    image: PlaceHolderImages.find((img) => img.id === "product-6"),
+    category: 'new-products'
   },
 ];
 
-export function Products() {
+export function Products({ title }: { title: string }) {
+  const productsToShow = title === "Best Sellers"
+    ? allProducts.filter(p => p.category === 'best-sellers')
+    : allProducts.filter(p => p.category === 'new-products');
+
   return (
-    <section id="products" className="py-16 md:py-24 bg-background">
+    <section className="py-16 md:py-24 bg-background">
       <div className="container">
         <div className="text-center max-w-3xl mx-auto">
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl font-headline">
-            Enterprise-Grade Cloud Products
+            {title}
           </h2>
-          <p className="mt-4 text-lg text-muted-foreground">
-            A comprehensive suite of cloud solutions built for security, reliability, and scale.
-          </p>
         </div>
 
-        <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
-          {products.map((product) => (
-            <Card key={product.title} className="flex flex-col">
-              <CardHeader className="items-start">
-                <div className="bg-primary/10 p-3 rounded-full mb-4">
-                  <product.icon className="h-6 w-6 text-primary" />
-                </div>
-                <CardTitle>{product.title}</CardTitle>
-                <CardDescription className="text-base">{product.description}</CardDescription>
-              </CardHeader>
-              <CardContent className="flex-grow">
-                <ul className="space-y-2">
-                  {product.features.map((feature) => (
-                    <li key={feature} className="flex items-center gap-2">
-                      <Check className="h-4 w-4 text-accent" />
-                      <span className="text-muted-foreground">{feature}</span>
-                    </li>
-                  ))}
-                </ul>
-              </CardContent>
-              <CardFooter className="flex-col items-start gap-2">
-                 <p className="font-semibold">{product.price}</p>
-                 <Button variant="outline" className="w-full">
-                  Learn More
-                </Button>
-              </CardFooter>
-            </Card>
+        <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+          {productsToShow.map((product) => (
+             product.image && <Card key={product.id}>
+             <Link href={`/products/${product.id}`}>
+               <Image
+                 src={product.image.imageUrl}
+                 alt={product.name}
+                 width={600}
+                 height={400}
+                 className="rounded-t-lg object-cover w-full aspect-square"
+                 data-ai-hint={product.image.imageHint}
+               />
+             </Link>
+             <CardHeader>
+               <CardTitle>{product.name}</CardTitle>
+             </CardHeader>
+             <CardContent>
+               <p className="font-semibold">${product.price}</p>
+             </CardContent>
+             <CardFooter>
+               <Button asChild className="w-full">
+                 <Link href={`/products/${product.id}`}>View Details</Link>
+               </Button>
+             </CardFooter>
+           </Card>
           ))}
         </div>
       </div>
