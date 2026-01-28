@@ -1,6 +1,6 @@
 "use client";
 
-import { useFormState, useFormStatus } from "react-dom";
+import { useFormStatus } from "react-dom";
 import { handleConsultation } from "@/app/actions";
 import { Button } from "@/components/ui/button";
 import {
@@ -14,7 +14,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useActionState } from "react";
 import {
   Dialog,
   DialogContent,
@@ -43,7 +43,7 @@ function SubmitButton() {
 
 export function Consultation() {
   const initialState = { success: false, message: "", data: null };
-  const [state, formAction] = useFormState(handleConsultation, initialState);
+  const [state, formAction] = useActionState(handleConsultation, initialState);
   const [isDialogOpen, setDialogOpen] = useState(false);
   const { toast } = useToast();
   const formRef = useRef<HTMLFormElement>(null);
